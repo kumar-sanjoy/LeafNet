@@ -1,0 +1,16 @@
+# macOS
+.DS_Store
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.log
+
+# Dataset splits are downloaded separately; never commit them.
+data/
+
+# Tooling
+.idea/
+.vscode/
+runs/
